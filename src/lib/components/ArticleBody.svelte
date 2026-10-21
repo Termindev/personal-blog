@@ -8,6 +8,7 @@
   onMount(() => {
     const anchors = document.querySelectorAll(".markdown-body a");
     anchors.forEach((anchor) => {
+      if (anchor.getAttribute("href")?.startsWith("#")) return;
       anchor.setAttribute("target", "_blank");
       anchor.setAttribute("rel", "noopener noreferrer");
     });
