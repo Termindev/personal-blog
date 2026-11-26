@@ -5,11 +5,10 @@
   "projects": {
     "projects": [
       {
-        "desc": "A website that lets you SHOW others what people think of you",
-        "name": "What People Think Of Me",
-        "link": "https://whatpeoplethinkof.me/",
-        "src": "https://github.com/Termindev/WPTOM",
-        "imgSrc": "/images/wptom.png"
+        "desc": "A global scholarships database built for maximum coverage and automated data updates",
+        "name": "Scholarshipped",
+        "link": "https://scholarshipped.info/",
+        "imgSrc": "/images/scholarshipped.png"
       },
       {
         "desc": "A mobile app that gamifies studying by letting you set a rating system for each subject and track your progress.",
@@ -17,6 +16,13 @@
         "link": "https://github.com/Termindev/study-forces/releases/latest",
         "src": "https://github.com/Termindev/study-forces",
         "imgSrc": "/images/studyforces.png"
+      },
+      {
+        "desc": "A website that lets you SHOW others what people think of you",
+        "name": "What People Think Of Me",
+        "link": "https://whatpeoplethinkof.me/",
+        "src": "https://github.com/Termindev/WPTOM",
+        "imgSrc": "/images/wptom.png"
       }
     ],
     "title": "Projects",

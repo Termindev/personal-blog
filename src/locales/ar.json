@@ -4,20 +4,28 @@
   "more": "والمزيد قريباً...",
   "projects": {
     "projects": [
-      {
-        "desc": "موقع مصمم لمساعدتك في مشاركة اراء الاخرين عنك",
-        "name": "What People Think Of Me",
-        "link": "https://whatpeoplethinkof.me/",
-        "src": "https://github.com/Termindev/WPTOM",
-        "imgSrc": "/images/wptom.png"
-      },
-      {
-        "desc": "تطبيق يجعل الدراسة أكثر متعة من خلال نظام تقييم لكل مادة  يقيس تقدمك.",
-        "name": "Study Forces",
-        "link": "https://github.com/Termindev/study-forces/releases/latest",
-        "src": "https://github.com/Termindev/study-forces",
-        "imgSrc": "/images/studyforces.png"
-      }
+      [
+        {
+          "desc": "قاعدة بيانات عالمية للمنح الدراسية، مصممة لتوفير أكبر قدر من التغطية وتحديث البيانات تلقائيًا",
+          "name": "Scholarshipped",
+          "link": "https://scholarshipped.info/",
+          "imgSrc": "/images/scholarshipped.png"
+        },
+        {
+          "desc": "تطبيق للهواتف المحمولة يحوّل الدراسة إلى تجربة ممتعة أشبه بالألعاب، حيث يتيح لك تحديد نظام تقييم خاص بكل مادة وتتبع تقدمك الدراسي.",
+          "name": "Study Forces",
+          "link": "https://github.com/Termindev/study-forces/releases/latest",
+          "src": "https://github.com/Termindev/study-forces",
+          "imgSrc": "/images/studyforces.png"
+        },
+        {
+          "desc": "موقع إلكتروني يتيح لك أن تُري الآخرين ما يعتقده الناس عنك.",
+          "name": "What People Think Of Me",
+          "link": "https://whatpeoplethinkof.me/",
+          "src": "https://github.com/Termindev/WPTOM",
+          "imgSrc": "/images/wptom.png"
+        }
+      ]
     ],
     "title": "المشاريع",
     "sub": "بعض <span class=''>المشاريع</span> التي عملت عليها",

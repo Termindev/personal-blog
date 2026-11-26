@@ -4,20 +4,28 @@
   "more": "И это ещё не всё...",
   "projects": {
     "projects": [
-      {
-        "desc": "Веб-сайт, который позволяет вам показать другим, что о вас думают люди",
-        "name": "What People Think Of Me",
-        "link": "https://whatpeoplethinkof.me/",
-        "src": "https://github.com/Termindev/WPTOM",
-        "imgSrc": "/images/wptom.png"
-      },
-      {
-        "desc": "Мобильное приложение, которое превращает обучение в игру, позволяя установить систему рейтинга для каждого предмета и отслеживать свой прогресс.",
-        "name": "Study Forces",
-        "link": "https://github.com/Termindev/study-forces/releases/latest",
-        "src": "https://github.com/Termindev/study-forces",
-        "imgSrc": "/images/studyforces.png"
-      }
+      [
+        {
+          "desc": "Глобальная база данных стипендий, созданная для максимально широкого охвата и автоматического обновления информации.",
+          "name": "Scholarshipped",
+          "link": "https://scholarshipped.info/",
+          "imgSrc": "/images/scholarshipped.png"
+        },
+        {
+          "desc": "Мобильное приложение, превращающее учёбу в игру: вы можете настроить собственную систему рейтинга для каждого предмета и отслеживать свой прогресс.",
+          "name": "Study Forces",
+          "link": "https://github.com/Termindev/study-forces/releases/latest",
+          "src": "https://github.com/Termindev/study-forces",
+          "imgSrc": "/images/studyforces.png"
+        },
+        {
+          "desc": "Веб-сайт, который позволяет показать другим, что люди думают о вас.",
+          "name": "What People Think Of Me",
+          "link": "https://whatpeoplethinkof.me/",
+          "src": "https://github.com/Termindev/WPTOM",
+          "imgSrc": "/images/wptom.png"
+        }
+      ]
     ],
     "title": "Проекты",
     "sub": "Некоторые из <span class=''>проектов</span>, над которыми я работал",
